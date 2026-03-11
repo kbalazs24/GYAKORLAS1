@@ -9,4 +9,10 @@ számítógép
 barack
 alma
 körte
+répa
+retek
+káposzta
+BMW
+Audi
+
 
