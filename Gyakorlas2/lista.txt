@@ -19,5 +19,9 @@ lila
 kék
 zöld
 
+kenéyr
+zsemle
+kifli
+
 
 
