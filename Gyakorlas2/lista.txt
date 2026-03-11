@@ -15,4 +15,9 @@ káposzta
 BMW
 Audi
 
+lila
+kék
+zöld
+
+
 
