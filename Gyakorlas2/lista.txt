@@ -6,3 +6,5 @@ csoki
 fagyi
 playstation
 számítógép
+BMW
+Audi
