@@ -15,6 +15,7 @@ káposzta
 BMW
 Audi
 
+
 lila
 kék
 zöld
@@ -24,4 +25,8 @@ zsemle
 kifli
 
 
+
+
+jázmin
+tulipán
 
